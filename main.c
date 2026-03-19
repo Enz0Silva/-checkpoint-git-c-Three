@@ -7,6 +7,7 @@ int main (){
     printf("Valeu pelas dicas");
     printf("Last commit ksks");
     prinf("Prefico Nodejs");
+    prinf("Hello ryan");
     return 0;
 }
  
