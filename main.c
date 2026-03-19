@@ -1,4 +1,4 @@
-#include <studio.h>
+#include <stdio.h>
 
 int main (){
     printf ("Hello Filipe");
@@ -6,9 +6,10 @@ int main (){
     printf("Hello Enzo");
     printf("Valeu pelas dicas");
     printf("Last commit ksks");
-    prinf("Prefico Nodejs");
-    prinf("Hello ryan");
-    prinf("tenho 19 anos");
+    printf("Prefico Nodejs");
+    printf("Hello ryan");
+    printf("tenho 19 anos");
+    printf("prefiro python");
     return 0;
 }
  
